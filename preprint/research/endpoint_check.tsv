@@ -1,0 +1,7 @@
+run	route	reads	starts	ends	positions	tags
+SRR29089092	continuous	16	7	6	8	3
+SRR29089092	other	1	1	1	1	0
+SRR29089092	upstream	16	7	4	7	4
+SRR29089093	continuous	9	3	5	6	0
+SRR29089093	other	2	1	1	1	0
+SRR29089093	upstream	13	5	5	6	0
